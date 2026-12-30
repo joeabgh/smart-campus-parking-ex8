@@ -3,7 +3,7 @@
 ## Team Details
 * **Student 1:** Joe Abou Ghannam | 322470998
 * **Student 2:** Amit Asaf | 207659087
-* **GitHub Repository:** [https://github.com/your-username/smart-campus-parking-ex8]
+* **GitHub Repository:** https://github.com/joeabgh/smart-campus-parking-ex8
 * **Course:** 61756 - Software Engineering Methods, Braude College of Engineering, Karmiel
 
 ## Build & Verify (No MySQL Needed for Domain Tests)
